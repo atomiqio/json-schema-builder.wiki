@@ -210,6 +210,31 @@ Validation for string types
 Validation for array types
 --------------------------
 
+### additionalItems and items
+
+* [Specificaton](http://json-schema.org/latest/json-schema-validation.html#anchor37)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/additionalItems.json)
+
+#### additionalItems as schema
+
+Schema
+
+```
+"schema": {
+	"items": [{}],
+	"additionalItems": {"type": "integer"}
+}
+```
+
+API
+
+```
+var schema = json.schema()
+            .items([json.schema()])
+            .additionalItems(json.schema().integer());
+```
+
+
 
 
 
