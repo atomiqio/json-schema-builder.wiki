@@ -92,6 +92,38 @@ var schema = json.schema()
                 json.schema().property('baz', json.null(), true)]);
 ```
 
+### anyOf
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor85)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/anyOf.json)
+
+#### anyOf with base schema
+
+Schema
+
+```
+"schema": {
+	"type": "string",
+	"anyOf" : [
+		{
+			"maxLength": 2
+		},
+		{
+			"minLength": 4
+		}
+	]
+}
+```
+
+API
+
+```
+var schema = json.schema()
+              .string()
+              .anyOf([json.schema().maxLength(2), json.schema().minLength(4)]);
+```
+
+
 Validation for object types
 ----------------------------
 
