@@ -249,6 +249,21 @@ API
 
     var schema = json.schema().maxItems(2);
 
+### minItems
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor45)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/minItems.json)
+
+#### minItems validation
+
+Schema
+
+    "schema": {"minItems": 1}
+
+API
+
+    var schema = json.schema().minItems(1);
+
 
 
 
