@@ -123,6 +123,36 @@ var schema = json.schema()
               .anyOf([json.schema().maxLength(2), json.schema().minLength(4)]);
 ```
 
+### oneOf
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor88)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/oneOf.json)
+
+#### oneOf with base schema
+
+Schema
+
+```
+"schema": {
+	"type": "string",
+	"oneOf" : [
+		{
+			"minLength": 2
+		},
+		{
+			"maxLength": 4
+		}
+	]
+}
+```
+
+API
+
+```
+var schema = json.schema()
+              .string()
+              .oneOf([json.schema().minLength(2), json.schema().maxLength(4)]);
+```
 
 Validation for object types
 ----------------------------
