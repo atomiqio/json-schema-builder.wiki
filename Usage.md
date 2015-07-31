@@ -7,7 +7,7 @@ JavaScript
 
 EcmaScript 6
 
-    import * as json from 'json-schema-builder');
+    import * as json from 'json-schema-builder';
 
 Validation for any instance type
 --------------------------------
