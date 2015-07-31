@@ -52,6 +52,45 @@ API
 
     var schema = json.schema().type(['integer', 'string']);
 
+### allOf
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor82)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/allOf.json)
+
+#### allOf with base schema
+
+Schema
+
+```
+"schema": {
+	"properties": {"bar": {"type": "integer"}},
+	"required": ["bar"],
+	"allOf" : [
+		{
+			"properties": {
+				"foo": {"type": "string"}
+			},
+			"required": ["foo"]
+		},
+		{
+			"properties": {
+				"baz": {"type": "null"}
+			},
+			"required": ["baz"]
+		}
+	]
+}
+```
+
+API
+
+```
+var schema = json.schema()
+              .property('bar', json.integer(), true)
+              .allOf([
+                json.schema().property('foo', json.string(), true),
+                json.schema().property('baz', json.null(), true)]);
+```
 
 Validation for object types
 ----------------------------
