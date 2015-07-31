@@ -205,6 +205,22 @@ Validation for numeric types
 Validation for string types
 ---------------------------
 
+### maxLength
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor26)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maxLength.json)
+
+#### maxlength validation
+
+Schema
+
+    "schema": {"maxLength": 2}
+
+API
+
+    var schema = json.schema().maxLength(2);
+
+
 
 
 Validation for array types
