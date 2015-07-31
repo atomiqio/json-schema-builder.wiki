@@ -154,6 +154,29 @@ var schema = json.schema()
               .oneOf([json.schema().minLength(2), json.schema().maxLength(4)]);
 ```
 
+### not
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor91)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/not.json)
+
+#### not multiple types
+
+Schema
+
+```
+"schema": {
+	"not": {"type": ["integer", "boolean"]}
+}
+```
+
+API
+
+```
+var schema = json.schema()
+              .not(json.schema().type(['integer', 'boolean']));
+```
+
+
 Validation for object types
 ----------------------------
 
