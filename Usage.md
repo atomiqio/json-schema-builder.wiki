@@ -234,6 +234,21 @@ var schema = json.schema()
             .additionalItems(json.schema().integer());
 ```
 
+### maxItems
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor42)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maxItems.json)
+
+#### maxItems validation
+
+Schema
+
+    "schema": {"maxItems": 2}
+
+API
+
+    var schema = json.schema().maxItems(2);
+
 
 
 
