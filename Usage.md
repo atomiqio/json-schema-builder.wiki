@@ -176,6 +176,22 @@ var schema = json.schema()
               .not(json.schema().type(['integer', 'boolean']));
 ```
 
+### definitions
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor94)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/definitions.json)
+
+#### valid definition
+
+Schema
+
+    "schema": {"$ref": "http://json-schema.org/draft-04/schema#"}
+
+API
+
+    var schema = json.schema().$ref('http://json-schema.org/draft-04/schema#');
+
+
 
 Validation for object types
 ----------------------------
