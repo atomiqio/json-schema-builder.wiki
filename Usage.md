@@ -264,6 +264,21 @@ API
 
     var schema = json.schema().minItems(1);
 
+### uniqueItems
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor49)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/uniqueItems.json)
+
+#### uniqueItems validation
+
+Schema
+
+    "schema": {"uniqueItems": true}
+
+API
+
+    var schema = json.schema().uniqueItems(true);
+
 
 
 
