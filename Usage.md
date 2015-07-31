@@ -220,6 +220,21 @@ API
 
     var schema = json.schema().maxLength(2);
 
+### minLength
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor29)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/minLength.json)
+
+#### minLength validation
+
+Schema
+
+    "schema": {"minLength": 2}
+
+API
+
+    var schema = json.schema().minLength(2);
+
 
 
 
