@@ -275,6 +275,43 @@ var schema = json.schema()
 						 .additionalProperties(json.schema().boolean());
 ```
 
+### properties
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor64)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/properties.json)
+
+#### object properties validation
+
+Schema
+
+```
+"schema": {
+	"properties": {
+		"foo": {"type": "integer"},
+		"bar": {"type": "string"}
+	}
+}
+```
+
+API
+
+```
+var schema = json.schema()
+          .properties({
+            foo: json.integer(),
+            bar: json.string()
+          });
+```
+
+*Equivalent usage:*
+
+```
+var schema = json.schema()
+              .property('foo', json.integer())
+              .property('bar', json.string());
+```
+
+
 
 
 Validation for numeric types
