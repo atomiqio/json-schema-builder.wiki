@@ -337,7 +337,27 @@ var schema = json.schema()
               .patternProperty('aaa*', json.maximum(20));
 ```
 
+### dependencies
 
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor70)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/dependencies.json)
+
+#### dependencies validation
+
+Schema
+
+```
+"schema": {
+	"dependencies": {"bar": ["foo"]}
+}
+```
+
+API
+
+```
+var schema = json.schema()
+              .dependencies({ 'bar': ['foo'] });
+```
 
 Validation for numeric types
 ----------------------------
