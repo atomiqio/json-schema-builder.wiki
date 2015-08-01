@@ -215,7 +215,29 @@ API
 
     var schema = json.schema().multipleOf(1.5);
 
+### maximum and exclusiveMaximum
 
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor17)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maximum.json)
+
+#### maximum with exclusiveMaximum validation
+
+Schema
+
+```
+"schema": {
+	"maximum": 3.0,
+	"exclusiveMaximum": true
+}
+```
+
+API
+
+```
+var schema = json.schema()
+              .maximum(3.0)
+              .exclusiveMaximum(true);
+```
 
 
 Validation for string types
