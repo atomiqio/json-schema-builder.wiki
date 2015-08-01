@@ -235,6 +235,21 @@ API
 
     var schema = json.schema().minLength(2);
 
+### pattern
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor33)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/pattern.json)
+
+#### pattern validation
+
+Schema
+
+    "schema": {"pattern": "^a*$"}
+
+API
+
+    var schema = json.schema().pattern('^a*$');
+
 
 
 
