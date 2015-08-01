@@ -311,6 +311,31 @@ var schema = json.schema()
               .property('bar', json.string());
 ```
 
+### patternProperties
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor64)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/patternProperties.json)
+
+#### multiple simultaneous patternProperties are validated
+
+Schema
+
+```
+"schema": {
+	"patternProperties": {
+		"a*": {"type": "integer"},
+		"aaa*": {"maximum": 20}
+	}
+}
+```
+
+API
+
+```
+var schema = json.schema()
+              .patternProperty('a*', json.integer())
+              .patternProperty('aaa*', json.maximum(20));
+```
 
 
 
