@@ -196,6 +196,23 @@ API
 Validation for object types
 ----------------------------
 
+### maxProperties
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor54)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maxProperties.json)
+
+#### maxProperties validation
+
+Schema
+
+    "schema": {"maxProperties": 2}
+
+API
+
+    var schema = json.schema().maxProperties(2);
+
+
+
 
 Validation for numeric types
 ----------------------------
