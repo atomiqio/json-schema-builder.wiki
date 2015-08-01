@@ -200,6 +200,22 @@ Validation for object types
 Validation for numeric types
 ----------------------------
 
+### multipleOf
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor14)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/multipleOf.json)
+
+#### multipleOf number validation
+
+Schema
+
+    "schema": {"multipleOf": 1.5}
+
+API
+
+    var schema = json.schema().multipleOf(1.5);
+
+
 
 
 Validation for string types
