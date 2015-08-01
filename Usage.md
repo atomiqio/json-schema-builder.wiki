@@ -253,6 +253,27 @@ schema = json.schema()
         .property('bar', {});
 ```
 
+### additionalProperties
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor64)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/additionalProperties.json)
+
+#### additionalProperties can exist by itself
+
+Schema
+
+```
+"schema": {
+	"additionalProperties": {"type": "boolean"}
+}
+```
+
+API
+
+```
+var schema = json.schema()
+						 .additionalProperties(json.schema().boolean());
+```
 
 
 
