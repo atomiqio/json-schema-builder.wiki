@@ -211,6 +211,21 @@ API
 
     var schema = json.schema().maxProperties(2);
 
+### minProperties
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor57)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/minProperties.json)
+
+#### minProperties validation
+
+Schema
+
+    "schema": {"minProperties": 1}
+
+API
+
+    var schema = json.schema().minProperties(1);
+
 
 
 
