@@ -226,6 +226,33 @@ API
 
     var schema = json.schema().minProperties(1);
 
+### required
+
+* [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor61)
+* [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/required.json)
+
+#### required validation
+
+Schema
+
+```
+"schema": {
+	"properties": {
+		"foo": {},
+		"bar": {}
+	},
+	"required": ["foo"]
+}
+```
+
+API
+
+```
+schema = json.schema()
+        .property('foo', {}, true)
+        .property('bar', {});
+```
+
 
 
 
