@@ -43,6 +43,8 @@ EcmaScript 6
 
     import * as json from 'json-schema-builder';
 
+The following sections correlate to the JSON Schema [validation specifications](http://json-schema.org/latest/json-schema-validation.html). For each section, there is one or more JSON Schema samples from the [JSON Schema Test Suite](https://github.com/json-schema/JSON-Schema-Test-Suite). For each sample, the equivalent builder API is demonstrated. 
+
 Validation for any instance type
 --------------------------------
 
@@ -60,6 +62,10 @@ Schema
 API
 
     var schema = json.schema().enum([1, 2, 3]);
+
+or simply
+
+    var schema = json.schema().enum(1, 2, 3);
 
 ### type
 
@@ -581,7 +587,6 @@ Schema
 API
 
     var schema = json.schema().uniqueItems(true);
-
 
 
 
