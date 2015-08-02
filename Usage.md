@@ -9,8 +9,27 @@ Contents
   * [anyOf](#anyOf)
   * [oneOf](#oneOf)
   * [not](#not)
-
-
+* [Validation for object types](#validation-for-object-types)
+  * [maxProperties](#maxProperties)
+  * [minProperties](#minProperties)
+  * [required](#required)
+  * [additionalProperties](#additionalProperties)
+  * [properties](#properties)
+  * [patternProperties](#patternProperties)
+  * [dependencies](#dependencies)
+* [Validation for numeric types](#validation-for-numeric-types)
+  * [multipleOf](#multipleOf)
+  * [maximum and exclusiveMaximum](#maximum-and-exclusivemaximum)
+  * [minimum and exclusiveMinimum](#minimum-and-exclusiveminimum)
+* [Validation for string types](#validation-for-string-types)
+  * [maxLength](#maxLength)
+  * [minLength](#minLength)
+  * [pattern](#pattern)
+* [Validation for array types](#validation-for-array-types)
+  * [additionalItems and items](#additionalitems-and-items)
+  * [maxItems](#maxItems)
+  * [minItems](#minItems)
+  * [uniqueItems](#uniqueItems)
 
 
 Usage
@@ -562,7 +581,6 @@ Schema
 API
 
     var schema = json.schema().uniqueItems(true);
-
 
 
 
