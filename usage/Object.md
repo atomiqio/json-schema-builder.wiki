@@ -1,5 +1,4 @@
-Validation for object types
-----------------------------
+Validation for object types.
 
 ### maxProperties
 
