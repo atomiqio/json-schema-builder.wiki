@@ -1,5 +1,6 @@
 Validation for any instance type.
 
+***
 ### enum
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor76)
