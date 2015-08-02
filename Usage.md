@@ -32,6 +32,7 @@ Contents
   * [uniqueItems](#uniqueItems)
 
 
+***
 Usage
 -----
 
@@ -45,6 +46,7 @@ EcmaScript 6
 
 The following sections correlate to the JSON Schema [validation specifications](http://json-schema.org/latest/json-schema-validation.html). For each section, there is one or more JSON Schema samples from the [JSON Schema Test Suite](https://github.com/json-schema/JSON-Schema-Test-Suite). For each sample, the equivalent builder API is demonstrated. 
 
+***
 Validation for any instance type
 --------------------------------
 
@@ -53,7 +55,11 @@ Validation for any instance type
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor76)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/enum.json)
 
-#### Simple enum validation
+#### Description
+
+#### Examples
+
+##### Simple enum validation
 
 Schema
 
@@ -67,11 +73,16 @@ or simply
 
     var schema = json.schema().enum(1, 2, 3);
 
+
+
+
+***
 ### type
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor79)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/type.json)
 
+***
 #### Integer type matches integers
 
 Schema
@@ -82,6 +93,7 @@ API
 
     var schema = json.schema().integer();
 
+***
 #### Specifying multiple types
 
 Schema
@@ -92,11 +104,13 @@ API
 
     var schema = json.schema().type(['integer', 'string']);
 
+***
 ### allOf
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor82)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/allOf.json)
 
+***
 #### allOf with base schema
 
 Schema
@@ -132,11 +146,13 @@ var schema = json.schema()
                 json.schema().property('baz', json.null(), true)]);
 ```
 
+***
 ### anyOf
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor85)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/anyOf.json)
 
+***
 #### anyOf with base schema
 
 Schema
@@ -163,11 +179,13 @@ var schema = json.schema()
               .anyOf([json.schema().maxLength(2), json.schema().minLength(4)]);
 ```
 
+***
 ### oneOf
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor88)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/oneOf.json)
 
+***
 #### oneOf with base schema
 
 Schema
@@ -194,11 +212,13 @@ var schema = json.schema()
               .oneOf([json.schema().minLength(2), json.schema().maxLength(4)]);
 ```
 
+***
 ### not
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor91)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/not.json)
 
+***
 #### not multiple types
 
 Schema
@@ -216,11 +236,13 @@ var schema = json.schema()
               .not(json.schema().type(['integer', 'boolean']));
 ```
 
+***
 ### definitions
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor94)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/definitions.json)
 
+***
 #### valid definition
 
 Schema
@@ -233,6 +255,7 @@ API
 
 
 
+***
 Validation for object types
 ----------------------------
 
@@ -241,6 +264,7 @@ Validation for object types
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor54)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maxProperties.json)
 
+***
 #### maxProperties validation
 
 Schema
@@ -251,11 +275,13 @@ API
 
     var schema = json.schema().maxProperties(2);
 
+***
 ### minProperties
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor57)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/minProperties.json)
 
+***
 #### minProperties validation
 
 Schema
@@ -266,11 +292,13 @@ API
 
     var schema = json.schema().minProperties(1);
 
+***
 ### required
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor61)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/required.json)
 
+***
 #### required validation
 
 Schema
@@ -293,11 +321,13 @@ schema = json.schema()
         .property('bar', {});
 ```
 
+***
 ### additionalProperties
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor64)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/additionalProperties.json)
 
+***
 #### additionalProperties can exist by itself
 
 Schema
@@ -315,11 +345,13 @@ var schema = json.schema()
 						 .additionalProperties(json.schema().boolean());
 ```
 
+***
 ### properties
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor64)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/properties.json)
 
+***
 #### object properties validation
 
 Schema
@@ -351,11 +383,13 @@ var schema = json.schema()
               .property('bar', json.string());
 ```
 
+***
 ### patternProperties
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor64)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/patternProperties.json)
 
+***
 #### multiple simultaneous patternProperties are validated
 
 Schema
@@ -377,11 +411,13 @@ var schema = json.schema()
               .patternProperty('aaa*', json.maximum(20));
 ```
 
+***
 ### dependencies
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor70)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/dependencies.json)
 
+***
 #### dependencies validation
 
 Schema
@@ -399,6 +435,7 @@ var schema = json.schema()
               .dependencies({ 'bar': ['foo'] });
 ```
 
+***
 Validation for numeric types
 ----------------------------
 
@@ -407,6 +444,7 @@ Validation for numeric types
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor14)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/multipleOf.json)
 
+***
 #### multipleOf number validation
 
 Schema
@@ -417,11 +455,13 @@ API
 
     var schema = json.schema().multipleOf(1.5);
 
+***
 ### maximum and exclusiveMaximum
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor17)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maximum.json)
 
+***
 #### maximum with exclusiveMaximum validation
 
 Schema
@@ -441,11 +481,13 @@ var schema = json.schema()
               .exclusiveMaximum(true);
 ```
 
+***
 ### minimum and exclusiveMinimum
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor21)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/minimum.json)
 
+***
 #### minimum with exclusiveMinimum
 
 Schema
@@ -465,6 +507,7 @@ var schema = json.schema()
               .exclusiveMinimum(true);
 ```
 
+***
 Validation for string types
 ---------------------------
 
@@ -473,6 +516,7 @@ Validation for string types
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor26)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maxLength.json)
 
+***
 #### maxlength validation
 
 Schema
@@ -483,11 +527,13 @@ API
 
     var schema = json.schema().maxLength(2);
 
+***
 ### minLength
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor29)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/minLength.json)
 
+***
 #### minLength validation
 
 Schema
@@ -498,11 +544,13 @@ API
 
     var schema = json.schema().minLength(2);
 
+***
 ### pattern
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor33)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/pattern.json)
 
+***
 #### pattern validation
 
 Schema
@@ -516,6 +564,7 @@ API
 
 
 
+***
 Validation for array types
 --------------------------
 
@@ -524,6 +573,7 @@ Validation for array types
 * [Specificaton](http://json-schema.org/latest/json-schema-validation.html#anchor37)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/additionalItems.json)
 
+***
 #### additionalItems as schema
 
 Schema
@@ -543,11 +593,13 @@ var schema = json.schema()
             .additionalItems(json.schema().integer());
 ```
 
+***
 ### maxItems
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor42)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/maxItems.json)
 
+***
 #### maxItems validation
 
 Schema
@@ -558,11 +610,13 @@ API
 
     var schema = json.schema().maxItems(2);
 
+***
 ### minItems
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor45)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/minItems.json)
 
+***
 #### minItems validation
 
 Schema
@@ -573,11 +627,13 @@ API
 
     var schema = json.schema().minItems(1);
 
+***
 ### uniqueItems
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor49)
 * [Test](https://github.com/json-schema/JSON-Schema-Test-Suite/blob/develop/tests/draft4/uniqueItems.json)
 
+***
 #### uniqueItems validation
 
 Schema
@@ -587,6 +643,3 @@ Schema
 API
 
     var schema = json.schema().uniqueItems(true);
-
-
-
