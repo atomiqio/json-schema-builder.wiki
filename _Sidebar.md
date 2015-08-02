@@ -4,7 +4,7 @@ Contents
 ========
 
 * [Usage](wiki/Usage)
-* [Validation for any instance type](wiki/any#validation-for-any-instance-type)
+* [Validation for any instance type](wiki/Any#validation-for-any-instance-type)
   * [enum](wiki/any#enum)
   * [type](wiki/any#type)
   * [allOf](wiki/any#allOf)
