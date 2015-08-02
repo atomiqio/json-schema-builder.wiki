@@ -1,5 +1,6 @@
 Validation for object types.
 
+***
 ### maxProperties
 
 * [Specification](http://json-schema.org/latest/json-schema-validation.html#anchor54)
