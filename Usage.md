@@ -1,5 +1,20 @@
+Contents
+========
+
+* [Usage](#usage)
+* [Validation for any instance type](#validation-for-any-instance-type)
+  * [enum](#enum)
+  * [type](#type)
+  * [allOf](#allOf)
+  * [anyOf](#anyOf)
+  * [oneOf](#oneOf)
+  * [not](#not)
+
+
+
+
 Usage
-=====
+-----
 
 JavaScript
 
@@ -42,7 +57,7 @@ API
 
     var schema = json.schema().integer();
 
-#### Multiple types can be specified in an array
+#### Specifying multiple types
 
 Schema
 
