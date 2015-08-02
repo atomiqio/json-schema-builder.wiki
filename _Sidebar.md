@@ -3,7 +3,7 @@
 Contents
 ========
 
-* [Usage](#usage)
+* [Usage](wiki/Usage)
 * [Validation for any instance type](#validation-for-any-instance-type)
   * [enum](#enum)
   * [type](#type)
