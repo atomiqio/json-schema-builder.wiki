@@ -15,7 +15,7 @@ Schema
 
 API
 
-    var schema = json.schema().maxProperties(2);
+    var schema = json.maxProperties(2);
 
 ***
 ### minProperties
@@ -32,7 +32,7 @@ Schema
 
 API
 
-    var schema = json.schema().minProperties(1);
+    var schema = json.minProperties(1);
 
 ***
 ### required
@@ -58,7 +58,7 @@ Schema
 API
 
 ```
-schema = json.schema()
+var schema = json
         .property('foo', {}, true)
         .property('bar', {});
 ```
@@ -82,10 +82,7 @@ Schema
 
 API
 
-```
-var schema = json.schema()
-						 .additionalProperties(json.schema().boolean());
-```
+    var schema = json.additionalProperties(json.boolean());
 
 ***
 ### properties
@@ -110,7 +107,7 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
           .properties({
             foo: json.integer(),
             bar: json.string()
@@ -120,7 +117,7 @@ var schema = json.schema()
 *Equivalent usage:*
 
 ```
-var schema = json.schema()
+var schema = json
               .property('foo', json.integer())
               .property('bar', json.string());
 ```
@@ -148,7 +145,7 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
               .patternProperty('a*', json.integer())
               .patternProperty('aaa*', json.maximum(20));
 ```
@@ -172,8 +169,5 @@ Schema
 
 API
 
-```
-var schema = json.schema()
-              .dependencies({ 'bar': ['foo'] });
-```
+    var schema = json.dependencies({ 'bar': ['foo'] });
 
