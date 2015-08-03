@@ -15,7 +15,7 @@ Schema
 
 API
 
-    var schema = json.schema().maxLength(2);
+    var schema = json.maxLength(2);
 
 ***
 ### minLength
@@ -32,7 +32,7 @@ Schema
 
 API
 
-    var schema = json.schema().minLength(2);
+    var schema = json.minLength(2);
 
 ***
 ### pattern
@@ -49,6 +49,6 @@ Schema
 
 API
 
-    var schema = json.schema().pattern('^a*$');
+    var schema = json.pattern('^a*$');
 
 
