@@ -18,11 +18,11 @@ Schema
 
 API
 
-    var schema = json.schema().enum([1, 2, 3]);
+    var schema = json.enum([1, 2, 3]);
 
 or simply
 
-    var schema = json.schema().enum(1, 2, 3);
+    var schema = json.enum(1, 2, 3);
 
 
 
@@ -42,7 +42,7 @@ Schema
 
 API
 
-    var schema = json.schema().integer();
+    var schema = json.integer();
 
 ***
 #### Specifying multiple types
@@ -53,7 +53,7 @@ Schema
 
 API
 
-    var schema = json.schema().type(['integer', 'string']);
+    var schema = json.type(['integer', 'string']);
 
 ***
 ### allOf
@@ -90,11 +90,11 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
               .property('bar', json.integer(), true)
               .allOf([
-                json.schema().property('foo', json.string(), true),
-                json.schema().property('baz', json.null(), true)]);
+                json.property('foo', json.string(), true),
+                json.property('baz', json.null(), true)]);
 ```
 
 ***
@@ -125,9 +125,9 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
               .string()
-              .anyOf([json.schema().maxLength(2), json.schema().minLength(4)]);
+              .anyOf([json.maxLength(2), json.minLength(4)]);
 ```
 
 ***
@@ -158,9 +158,9 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
               .string()
-              .oneOf([json.schema().minLength(2), json.schema().maxLength(4)]);
+              .oneOf([json.minLength(2), json.maxLength(4)]);
 ```
 
 ***
@@ -183,8 +183,8 @@ Schema
 API
 
 ```
-var schema = json.schema()
-              .not(json.schema().type(['integer', 'boolean']));
+var schema = json
+              .not(json.type(['integer', 'boolean']));
 ```
 
 ***
@@ -202,4 +202,4 @@ Schema
 
 API
 
-    var schema = json.schema().$ref('http://json-schema.org/draft-04/schema#');
+    var schema = json.$ref('http://json-schema.org/draft-04/schema#');
