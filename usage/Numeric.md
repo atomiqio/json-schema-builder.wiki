@@ -17,7 +17,7 @@ Schema
 
 API
 
-    var schema = json.schema().multipleOf(1.5);
+    var schema = json.multipleOf(1.5);
 
 ***
 ### maximum and exclusiveMaximum
@@ -40,7 +40,7 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
               .maximum(3.0)
               .exclusiveMaximum(true);
 ```
@@ -66,7 +66,7 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
               .minimum(1.1)
               .exclusiveMinimum(true);
 ```
