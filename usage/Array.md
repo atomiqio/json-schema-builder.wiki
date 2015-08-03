@@ -21,9 +21,9 @@ Schema
 API
 
 ```
-var schema = json.schema()
+var schema = json
             .items([json.schema()])
-            .additionalItems(json.schema().integer());
+            .additionalItems(json.integer());
 ```
 
 ***
@@ -41,7 +41,7 @@ Schema
 
 API
 
-    var schema = json.schema().maxItems(2);
+    var schema = json.maxItems(2);
 
 ***
 ### minItems
@@ -58,7 +58,7 @@ Schema
 
 API
 
-    var schema = json.schema().minItems(1);
+    var schema = json.minItems(1);
 
 ***
 ### uniqueItems
@@ -75,4 +75,4 @@ Schema
 
 API
 
-    var schema = json.schema().uniqueItems(true);
+    var schema = json.uniqueItems(true);
